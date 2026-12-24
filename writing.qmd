@@ -6,3 +6,5 @@ listing:
   type: default
   feed: true
 ---
+
+Series: [When the Agent Can Do It All](series.qmd)

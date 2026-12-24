@@ -1,0 +1,12 @@
+---
+title: "When the Agent Can Do It All"
+subtitle: "Rethinking math and school after AI"
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  include:
+    categories: "agent-series"
+---
+
+AI is producing proofs and solutions for some of the world's biggest open problems, and it can do all our homework. When all the work can be done for us, what should it mean to learn, teach, and pursue knowledge? Let's redesign public education for the age of AI, starting with math.
