@@ -31,3 +31,9 @@ A Stronger, Bolder Vision for Public Education
 :::
 
 :::
+
+::: {.home-subscribe}
+```{=html}
+<script async data-uid="32832c8ffc" src="https://deval-mehta.kit.com/32832c8ffc/index.js"></script>
+```
+:::
