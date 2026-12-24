@@ -77,3 +77,12 @@ h2 {
 .home-subscribe {
   margin-top: 2rem;
 }
+
+:focus-visible {
+  outline: 3px solid $plum;
+  outline-offset: 2px;
+}
+
+.navbar :focus-visible {
+  outline-color: $parchment;
+}
