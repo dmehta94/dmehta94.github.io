@@ -1,0 +1,31 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;600&family=EB+Garamond:wght@500&display=swap');
+
+// Brand colors, named once
+$plum: #3E1A5C;
+$green: #2A5C3F;
+$ink: #1C1C1A;
+$parchment: #F4EFE6;
+
+// Settings that Bootstrap and Quarto already understand
+$primary: $plum;
+$body-bg: $parchment;
+$body-color: $ink;
+
+$font-family-sans-serif: 'Barlow', sans-serif;
+$headings-font-family: 'EB Garamond', serif;
+$headings-font-weight: 500;
+$line-height-base: 1.65;
+
+// Your turn: text size
+$font-size-root: 15px;
+
+/*-- scss:rules --*/
+h1 {
+  color: $plum;
+}
+
+// Your turn: color the h2 headings
+h2 {
+  color: $green;
+}
