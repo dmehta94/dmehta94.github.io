@@ -6,7 +6,7 @@ website:
   site-url: https://dmehta94.github.io
   navbar:
     logo: mark.svg
-    logo-alt: ""
+    logo-alt: "Home"
     right:
       - href: writing.qmd
         text: Writing
