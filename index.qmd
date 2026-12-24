@@ -6,7 +6,15 @@ pagetitle: "Deval Mehta"
 
 Thoughts on data and education from a former math teacher no one asked.
 
+::: {.home-intro}
+
+::: {.home-text}
 Data science isn't just for business insights. It can also help show whether public systems give people what they need. Can transit-dependent communities get where they need to go? Does public school serve learners of every level? I'm digging into the first with data and redesigning the second from the ground up. [Let's talk](https://linkedin.com/in/dmehta94) about how we can solve these challenges together.
+:::
+
+![](photo-placeholder.svg){.home-photo fig-alt="Photo coming soon"}
+
+:::
 
 ::: {.home-cards}
 

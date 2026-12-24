@@ -52,3 +52,20 @@ h2 {
   grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
   gap: 1rem;
 }
+
+// Home intro: text and photo side by side, stacked on phones
+.home-intro {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.home-text {
+  flex: 1 1 20rem;
+}
+
+.home-photo {
+  width: 200px;
+  height: auto;
+}
