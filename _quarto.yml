@@ -1,0 +1,18 @@
+project:
+  type: website
+
+website:
+  title: "Dev Mehta"
+  site-url: https://dmehta94.github.io
+  navbar:
+    right:
+      - href: writing.qmd
+        text: Writing
+      - href: projects.qmd
+        text: Projects
+      - href: about.qmd
+        text: About
+
+format:
+  html:
+    theme: cosmo

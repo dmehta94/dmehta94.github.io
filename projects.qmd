@@ -1,0 +1,10 @@
+---
+title: "Projects"
+---
+
+## Connecting Queens
+
+A look at transit equity in Eastern Queens.
+
+- [Explore the map](https://dmehta94.github.io/connecting-queens-equity/map)
+- [Read the code](https://github.com/dmehta94/connecting-queens-equity)

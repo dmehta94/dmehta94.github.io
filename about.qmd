@@ -1,0 +1,8 @@
+---
+title: "About"
+---
+
+I'm Dev, a former New York City public school math teacher. Since then I've completed General Assembly's data science bootcamp and have been working on personal data projects.
+
+- [GitHub](https://github.com/dmehta94)
+- [LinkedIn](https://linkedin.com/in/dmehta94)
