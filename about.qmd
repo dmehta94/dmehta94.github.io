@@ -2,7 +2,11 @@
 title: "About"
 ---
 
-I'm Dev, a former New York City public school math teacher. Since then I've completed General Assembly's data science bootcamp and have been working on personal data projects.
+I'm Deval Mehta (Dev, for short), a lifelong New Yorker from the farthest reaches of Queens with a background in physics and math, and a passion for education and using data science to answer questions that benefit the public good. As a former public school math teacher, I embrace the importance of not just finding the right answer, but the journey to get there. My mathematical training taught me that every step you take toward the result matters, and my physics training taught me to ask whether things look the same from every frame of reference. I apply these same ideas to education and data science.
+
+Right now, I'm seeking new opportunities and working on two passion projects. *Connecting Queens: Equity in Transit & Access* is quite literally close to home, asking whether the neighborhoods that rely most on transit get reliable service to the places they need. *Fly to the Frontier: A Stronger, Bolder Vision for Public Education* redesigns 3K–12 public education from the ground up, starting with the system I know best, New York City Public Schools, with every step backed by research. It aims to deliver a truly emancipatory, world-class education where every learner becomes the professional they want to be, and an independent, civically engaged thinker who isn't afraid to question what they think they know.
+
+A lot of my work starts with what I needed growing up, as a curious kid with limited resources, but I transform my inquiries into systems and solutions that can help as many people as possible, building a better future for us all.
 
 - [GitHub](https://github.com/dmehta94)
 - [LinkedIn](https://linkedin.com/in/dmehta94)
