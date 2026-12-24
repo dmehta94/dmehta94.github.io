@@ -6,6 +6,7 @@ $plum: #3E1A5C;
 $green: #2A5C3F;
 $ink: #1C1C1A;
 $parchment: #F4EFE6;
+$sand: #6B6355;
 
 // Settings that Bootstrap and Quarto already understand
 $primary: $plum;
@@ -28,4 +29,12 @@ h1 {
 // Your turn: color the h2 headings
 h2 {
   color: $green;
+}
+
+// Footer in the label style
+.nav-footer {
+  color: $sand;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
 }

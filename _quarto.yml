@@ -5,6 +5,8 @@ website:
   title: "Deval Mehta"
   site-url: https://dmehta94.github.io
   navbar:
+    logo: mark.svg
+    logo-alt: ""
     right:
       - href: writing.qmd
         text: Writing
@@ -12,6 +14,8 @@ website:
         text: Projects
       - href: about.qmd
         text: About
+  page-footer:
+    center: "[GitHub](https://github.com/dmehta94) · [LinkedIn](https://linkedin.com/in/dmehta94)"
 
 format:
   html:
