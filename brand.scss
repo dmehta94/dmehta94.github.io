@@ -88,5 +88,6 @@ h2 {
 }
 
 .home-subscribe :focus-visible {
-  outline-color: $parchment;
+  outline: 3px solid $parchment !important;
+  outline-offset: 2px !important;
 }
