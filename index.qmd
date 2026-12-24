@@ -1,5 +1,5 @@
 ---
-pagetitle: "Dev Mehta"
+pagetitle: "Deval Mehta"
 ---
 
 # Hard public questions, fresh, rigorous answers.
