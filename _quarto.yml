@@ -15,7 +15,9 @@ website:
       - href: about.qmd
         text: About
   page-footer:
+    left: "© 2026 Deval Mehta"
     center: "[GitHub](https://github.com/dmehta94) · [LinkedIn](https://linkedin.com/in/dmehta94)"
+    right: "[RSS](writing.xml)"
 
 format:
   html:
