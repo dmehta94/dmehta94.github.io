@@ -19,9 +19,9 @@ Data science isn't just for business insights. It can also help show whether pub
 ::: {.home-cards}
 
 ::: {.home-card}
-### [Connecting Queens](projects.qmd#connecting-queens)
+### [Connecting Queens](projects.qmd)
 
-A look at transit equity in Eastern Queens.
+A transit equity analysis of the Queens bus network.
 :::
 
 ::: {.home-card}
