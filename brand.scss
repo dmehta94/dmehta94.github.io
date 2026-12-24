@@ -38,3 +38,17 @@ h2 {
   text-transform: uppercase;
   letter-spacing: 0.15em;
 }
+
+// Home cards: the look of each card
+.home-card {
+  border: 1px solid rgba($sand, 0.4);
+  border-radius: 6px;
+  padding: 1.25rem;
+}
+
+// Your turn: the .home-cards grid goes below
+.home-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1rem;
+}
